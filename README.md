@@ -1,11 +1,13 @@
+<p align="center">
+  <img src="assets/banner.png" alt="From engineering student to AI builder, follow the build. Samar Balousha, diving in AI." width="100%" />
+</p>
+
 <div align="center">
-  <img src="assets/avatar.png" alt="Portrait of Samar Balousha" width="140" height="140" />
 
   <h1>Samar M. Balousha</h1>
 
-  <p><strong>Intelligence Systems &amp; AI Engineer</strong></p>
+  <p><strong>AI engineer, engineering student turning ideas into working AI tools.</strong></p>
 
-  <p><em>She blooms in her own time.</em></p>
 </div>
 
 <div align="center">
@@ -19,16 +21,16 @@ Right now: AI systems · Data · Backend engineering · Community.
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-bb78ea?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-f18bc8?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/React-bb78ea?style=flat-square&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/PostgreSQL-f18bc8?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Supabase-bb78ea?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/RAG-f18bc8?style=flat-square" alt="RAG" />
-  <img src="https://img.shields.io/badge/pgvector-bb78ea?style=flat-square" alt="pgvector" />
-  <img src="https://img.shields.io/badge/SQLAlchemy-f18bc8?style=flat-square&logo=python&logoColor=white" alt="SQLAlchemy" />
-  <img src="https://img.shields.io/badge/Streamlit-bb78ea?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Gemini-f18bc8?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="assets/badges/python.png" alt="Python" height="24" />
+  <img src="assets/badges/fastapi.png" alt="FastAPI" height="24" />
+  <img src="assets/badges/react.png" alt="React" height="24" />
+  <img src="assets/badges/postgresql.png" alt="PostgreSQL" height="24" />
+  <img src="assets/badges/supabase.png" alt="Supabase" height="24" />
+  <img src="assets/badges/rag.png" alt="RAG" height="24" />
+  <img src="assets/badges/pgvector.png" alt="pgvector" height="24" />
+  <img src="assets/badges/sqlalchemy.png" alt="SQLAlchemy" height="24" />
+  <img src="assets/badges/streamlit.png" alt="Streamlit" height="24" />
+  <img src="assets/badges/gemini.png" alt="Gemini" height="24" />
 </p>
 
 **Featured work**
@@ -41,11 +43,8 @@ Right now: AI systems · Data · Backend engineering · Community.
 Currently: **Data Science &amp; AI Intern** at BRR Technology Solutions.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/samar-balousha-58750a258/"><img src="https://img.shields.io/badge/LinkedIn-bb78ea?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://wa.me/970597054114"><img src="https://img.shields.io/badge/WhatsApp-f18bc8?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-  <a href="https://resize-post-74223574.figma.site/"><img src="https://img.shields.io/badge/Portfolio-bb78ea?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samarbal&layout=compact&hide_border=true&bg_color=090d1b&title_color=f18bc8&text_color=f5f6fa" alt="Top languages" />
+  <a href="https://www.linkedin.com/in/samar-balousha-58750a258/"><img src="assets/badges/linkedin.png" alt="LinkedIn" height="24" /></a>
+  <a href="https://www.upwork.com/freelancers/~011609050eeb7a5ded"><img src="assets/badges/upwork.png" alt="Upwork" height="24" /></a>
+  <a href="https://wa.me/970597054114"><img src="assets/badges/whatsapp.png" alt="WhatsApp" height="24" /></a>
+  <a href="https://resize-post-74223574.figma.site/"><img src="assets/badges/portfolio.png" alt="Portfolio" height="24" /></a>
 </p>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Samar Balousha — profile banner</title>
+  <style>
+    @font-face {
+      font-family: "Poppins";
+      src: url("fonts/Poppins-Regular.ttf") format("truetype");
+      font-weight: 400;
+      font-style: normal;
+      font-display: block;
+    }
+    @font-face {
+      font-family: "Poppins";
+      src: url("fonts/Poppins-Medium.ttf") format("truetype");
+      font-weight: 500;
+      font-style: normal;
+      font-display: block;
+    }
+    @font-face {
+      font-family: "Poppins";
+      src: url("fonts/Poppins-Bold.ttf") format("truetype");
+      font-weight: 700;
+      font-style: normal;
+      font-display: block;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html, body {
+      width: 1280px;
+      height: 400px;
+      overflow: hidden;
+      background: #4A1C2C;
+    }
+
+    .banner {
+      position: relative;
+      width: 1280px;
+      height: 400px;
+      background: #4A1C2C;
+      overflow: hidden;
+    }
+
+    .arcs {
+      position: absolute;
+      inset: 0;
+      width: 1280px;
+      height: 400px;
+    }
+
+    .copy {
+      position: absolute;
+      z-index: 1;
+      left: 72px;
+      top: 48px;
+      font-family: "Poppins", sans-serif;
+      font-weight: 700;
+      font-size: 52px;
+      line-height: 1.02;
+      letter-spacing: -0.03em;
+      color: #F6EFE6;
+    }
+
+    .copy .accent { color: #B83A6B; }
+
+    .sign {
+      position: absolute;
+      z-index: 1;
+      left: 72px;
+      bottom: 32px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .sign img {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      display: block;
+    }
+
+    .sign p {
+      font-family: "Poppins", sans-serif;
+      font-weight: 500;
+      font-size: 18px;
+      line-height: 1;
+      letter-spacing: 0.01em;
+      color: #E6D3BF;
+    }
+
+    .sign strong {
+      font-weight: 700;
+      letter-spacing: 0.06em;
+    }
+  </style>
+</head>
+<body>
+  <div class="banner">
+    <svg class="arcs" viewBox="0 0 1280 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <!-- Top-right arch, the carousel's thin circle signature -->
+      <circle cx="1048" cy="36" r="248" fill="none" stroke="#7A2E4A" stroke-width="1.75" />
+      <!-- Wide lower arch, cresting under the open right side -->
+      <circle cx="860" cy="1120" r="820" fill="none" stroke="#7A2E4A" stroke-width="1.75" />
+    </svg>
+
+    <p class="copy">From engineering<br>student to<br><span class="accent">AI builder,</span><br>follow the build.</p>
+
+    <div class="sign">
+      <img src="../avatar.png" alt="" />
+      <p>just <strong>SAMAR</strong> | diving in AI</p>
+    </div>
+  </div>
+</body>
+</html>
