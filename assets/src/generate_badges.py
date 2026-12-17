@@ -43,6 +43,7 @@ BADGES = [
     ("linkedin", "LinkedIn", "4A1C2C", "linkedin"),
     ("upwork", "Upwork", "7A2E4A", "upwork"),
     ("whatsapp", "WhatsApp", "4A1C2C", "whatsapp"),
+    ("instagram", "Instagram", "7A2E4A", "instagram"),
     # Text only. The GitHub Pages mark is a wordmark and turns into a smudge at badge size.
     ("portfolio", "Portfolio", "B83A6B", None),
 ]

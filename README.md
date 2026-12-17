@@ -46,5 +46,6 @@ Currently: **Data Science &amp; AI Intern** at BRR Technology Solutions.
   <a href="https://www.linkedin.com/in/samar-balousha-58750a258/"><img src="assets/badges/linkedin.png" alt="LinkedIn" height="24" /></a>
   <a href="https://www.upwork.com/freelancers/~011609050eeb7a5ded"><img src="assets/badges/upwork.png" alt="Upwork" height="24" /></a>
   <a href="https://wa.me/970597054114"><img src="assets/badges/whatsapp.png" alt="WhatsApp" height="24" /></a>
-  <a href="https://resize-post-74223574.figma.site/"><img src="assets/badges/portfolio.png" alt="Portfolio" height="24" /></a>
+  <a href="https://www.instagram.com/samar_balousha/"><img src="assets/badges/instagram.png" alt="Instagram" height="24" /></a>
+  <a href="https://samarbalportfolio.vercel.app"><img src="assets/badges/portfolio.png" alt="Portfolio" height="24" /></a>
 </p>
